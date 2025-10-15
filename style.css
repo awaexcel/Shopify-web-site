@@ -1,0 +1,635 @@
+* {
+     margin: 0%;
+     padding: 0%;
+     box-sizing: border-box;
+}
+
+.logo3 {
+     width: 17%;
+     height: 7vh;
+     margin-top: 5px;
+
+}
+body{
+     padding-top: 5%;
+}
+
+.nav {
+     display: flex;
+     justify-content: space-between;
+     position: fixed;
+     top: 0;
+     right: 0;
+     left: 0;
+     z-index: 200;
+     padding: 20px;
+     background-color: #b9d8d3;
+
+
+
+
+}
+
+.list {
+
+     display: flex;
+     list-style-type: none;
+
+
+
+}
+
+.li {
+     color: black;
+     font-size: 25px;
+     font-family: Franklin Gothic Heavy;
+     margin-right: 10%;
+     
+
+
+}
+
+#li {
+
+     color: black;
+     font-size: 25px;
+     font-family: Franklin Gothic Heavy;
+     margin-left: 60px;
+     margin-right: 15px;
+
+}
+
+.divp2 {
+     margin-right: 35%;
+     display: flex;
+     justify-content: space-around;
+     background-color: #b9d8d3;
+     padding-top: 3%;
+
+
+}
+
+.p2 {
+     background-color: #b9d8d3;
+
+}
+
+
+.layout2 {
+     background-color: #b9d8d3;
+     height: 90vh;
+     display: flex;
+     position: relative;
+     overflow: hidden;
+     padding: 15px;
+
+
+
+
+}
+.start{
+     background-color: aliceblue;
+     color: black;
+     position: absolute;
+     right: -19px;
+     padding: 3px;
+     top: 35px;
+     opacity: 0;
+}
+
+.layout3 {
+
+     height: 65vh;
+     width: 55%;
+     margin-left: 2%;
+
+
+}
+
+.layout4 {
+     background-color: #177672;
+     width: 45%;
+     height: 85vh;
+     border-radius: 50%;
+     position: absolute;
+     right: -4%;
+     bottom: 20%;
+
+}
+
+
+.ima1 {
+     width: 35%;
+     height: 45vh;
+     position: absolute;
+     top: 40%;
+     left: 5%;
+     border-radius: 3%;
+
+}
+
+.ima2 {
+     width: 33%;
+     position: absolute;
+     top: 25%;
+     right: 27%;
+     border-radius: 3%;
+
+
+
+
+}
+
+.ima3 {
+     width: 15%;
+     position: absolute;
+     top: 71%;
+     left: -5%;
+     border-radius: 3%;
+
+}
+
+.ima4 {
+     width: 15%;
+     position: absolute;
+     top: 60%;
+     right: 50%;
+     border-radius: 3%;
+}
+
+.layout5 {
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr;
+     margin-top: 8%;
+
+}
+
+.layout5 i {
+     background-color: #056661;
+     color: white;
+     font-size: 20px;
+     border-radius: 20px;
+     padding: 1%;
+}
+
+.h13 {
+     margin-top: 3%;
+     margin-bottom: 3%;
+}
+
+h1 {
+     font-size: 3pc;
+     color: #056661;
+}
+
+.button1 {
+     background-color: #0f514d;
+     color: white;
+     padding: 9px;
+     border: none;
+     margin-top: 20px;
+     margin-bottom: 20px;
+     border-radius: 5%;
+
+}
+
+.p1 {
+     margin-top: 5%;
+     margin-bottom: 2px;
+}
+
+.button2 {
+     background-color: #0f514d;
+     color: white;
+     padding: 13px;
+     border: none;
+     border-radius: 20px;
+     margin-right: 15px;
+
+}
+.button2:hover .start{
+     color: #002D26;
+     background-color: white;
+     transition: calc(2s);
+     border: none;
+     opacity: 1;
+
+}
+.button2:hover {
+     color: #002D26;
+     background-color: white;
+     transition: calc(2s);
+     border: none;
+     opacity: 1;
+
+}
+
+a {
+     color: #056661;
+}
+
+.layout11 {
+     height: 20vh;
+     text-align: center;
+     margin-top: 5%;
+     font-size: 2pc;
+
+}
+
+.layout12 {
+     display: flex;
+     position: relative;
+     height: 70vh;
+     margin-top: 3%;
+     padding: 25px;
+
+}
+
+.h5 {
+     font-size: 50%;
+     margin-top: 15%;
+     margin-left: 6px;
+}
+
+.h6 {
+     font-size: 250%;
+     color: #056661;
+}
+
+.p3 {
+     font-size: 65%;
+}
+
+.layout13 {
+     width: 50%;
+
+}
+
+.layout14 {
+     width: 50%;
+     display: flex
+}
+
+.ima5 {
+     width: 6%;
+     position: absolute;
+     left: 50%;
+     top: 60%;
+     z-index: 100;
+     border-radius: 6%;
+}
+
+.ima6 {
+     width: 20%;
+     height: 50vh;
+     position: absolute;
+     right: 26%;
+     top: 20%;
+     border-radius: 5%;
+
+}
+
+.ima7 {
+     width: 20%;
+     height: 50vh;
+     position: absolute;
+     right: 5%;
+     border-radius: 5%;
+}
+
+.layout15 {
+
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     font-size: 130%;
+     margin-top: 8%;
+     gap: 5%;
+
+}
+
+.layout20 {
+     display: flex;
+     margin-top: 5%;
+     padding: 20px;
+     position: relative;
+}
+
+.layout21 {
+     display: flex;
+     width: 50%;
+}
+
+.layout22 {
+     height: 10vh;
+     width: 50%;
+
+}
+
+.h7 {
+     font-size: 3pc;
+     color: #056661;
+}
+
+.layout23 {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     font-size: 150%;
+     gap: 10%;
+     margin-top: 10%;
+
+}
+
+.ima8 {
+     width: 58%;
+     height: 75vh;
+}
+
+.divima9 {
+     position: absolute;
+     top: 40%;
+     left: 26%;
+     z-index: 99;
+
+}
+
+.p4 {
+     margin-left: 7%;
+     margin-bottom: 2%;
+}
+
+.ima9 {
+     width: 20%;
+}
+
+.layout30 {
+     display: flex;
+     margin-top: 9%;
+     padding: 20px;
+     position: relative;
+}
+
+.layout31 {
+     width: 50%;
+}
+
+.layout32 {
+     width: 50%;
+}
+
+.ima10 {
+     width: 55%;
+     border-radius: 5%;
+}
+
+.ima11 {
+     width: 9%;
+     position: absolute;
+     top: 40%;
+     left: 65%;
+     z-index: 99;
+     border-radius: 5%;
+
+}
+
+.ima12 {
+     width: 9%;
+     position: absolute;
+     top: 40%;
+     right: 16%;
+     border-radius: 5%;
+}
+
+.ima13 {
+     width: 9%;
+     position: absolute;
+     top: 40%;
+     right: 6%;
+     border-radius: 5%;
+}
+
+.layout33 {
+     font-size: 130%;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 4%;
+     margin-top: 9%;
+
+}
+
+.h8 {
+     font-size: 40px;
+     color: #056661;
+}
+
+.h9 {
+     margin-top: 10%;
+}
+
+.layout40 {
+     display: flex;
+     padding: 25px;
+     margin-top: 14%;
+     position: relative;
+}
+
+.ima14 {
+     width: 70%;
+     margin-left: 10%;
+     height: 80vh;
+     border-radius: 5%;
+
+}
+
+.ima15 {
+     width: 20%;
+     position: absolute;
+     left: 2%;
+     top: 25%;
+     border-radius: 5%;
+}
+
+.ima16 {
+     width: 11%;
+     position: absolute;
+     left: 23%;
+     top: 35%;
+     height: 30%;
+     border-radius: 5%;
+}
+
+.ima17 {
+     width: 11%;
+     position: absolute;
+     left: 35%;
+     top: 35%;
+     height: 30%;
+     border-radius: 5%;
+
+}
+
+.layout42 {
+     width: 50%;
+
+}
+
+.layout41 {
+     width: 50%;
+}
+
+.layout43 {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 5pc;
+     font-size: 18px;
+     margin-top: 10%;
+}
+
+.h10 {
+     font-size: 45px;
+     color: #056661;
+     margin-top: 3%;
+}
+
+.layout50 {
+     height: auto;
+     width: 100%;
+     display: flex;
+     position: relative;
+     overflow: hidden;
+     margin-top: 5%;
+}
+
+.layout51 {
+     background-color: #FBF7EC;
+     height: 40vh;
+     width: 75%;
+     display: flex;
+
+}
+
+.ima18 {
+     width: 35%;
+     position: absolute;
+     left: 20%;
+     top: 12%;
+}
+
+.ima19 {
+     width: 35%;
+     position: absolute;
+     left: 55%;
+     top: 2%;
+}
+
+.h12 {
+     font-size: 40px;
+     margin-bottom: 3%;
+}
+
+.layout53 {
+     margin-top: 5%;
+     margin-left: 5%;
+
+}
+
+span {
+     color: #056661;
+}
+
+.button3 {
+     background-color: #056661;
+     color: white;
+     margin-bottom: 3%;
+     padding: 1%;
+     border-radius: 8%;
+     border: none;
+}
+
+.layout52 {
+     background-color: #177A75;
+     width: 40%;
+     height: 50vh;
+     border-top-left-radius: 9pc;
+     position: absolute;
+     right: -1%;
+     border-bottom-left-radius: 9pc;
+}
+
+.layout60 {
+     background-color: #002D26;
+     height: 40vh;
+     width: 100%;
+     color: white;
+     display: flex;
+     justify-content: space-around;
+
+}
+
+li {
+     margin-top: 5%;
+     list-style-type: none;
+}
+
+.ul1 {
+     margin-top: 2%;
+}
+
+.layout65 {
+     background-color: #002D26;
+     color: white;
+     padding: 1%;
+     display: flex;
+
+
+}
+
+.layout65 li {
+     margin-top: 1px;
+     margin-right: 50px;
+
+}
+
+.ul {
+     display: flex;
+     margin-left: 50px;
+
+}
+
+.lastdiv ul {
+     display: flex;
+     margin-right: 3%;
+
+}
+
+.lastdiv {
+     display: flex;
+     justify-content: space-between;
+     background-color: #002D26;
+}
+
+
+
+.lastdiv i {
+     margin-left: 20px;
+     color: white;
+
+
+}
+
+
+
+.divbi {
+
+     margin-top: 1%;
+     margin-left: 2%;
+
+}
+
+.lastdiv li {
+     margin-right: 30px;
+     color: white;
+
+}
+hr{
+     border-color: black;
+}
